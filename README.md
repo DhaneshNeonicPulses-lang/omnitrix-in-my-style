@@ -22,11 +22,11 @@ A wearable, Omnitrix-inspired electronic prop. Turn the dial and an animated OLE
 | 2 | ESP32-C3 Super Mini | Controller |
 | 3 | TP4056 charging module | Wired directly to the battery |
 | 4 | LiPo battery | Any LiPo under 40×40 mm; a 480 mAh cell was used |
-| 5 | RGB LED | See the TODO in [electronics](electronics/README.md) |
+| 5 | RGB LED | Used a 4 pin RGB LED with common GND |
 | 6 | A3144 Hall-effect sensor × 3 | Dial rotation sensing |
 | 7 | Slide switch | Battery to ESP32 power |
-| 8 | Push button | See the TODO in [electronics](electronics/README.md) |
-| 9 | Neodymium magnets | 3 mm diameter × 2 mm thick; count TODO |
+| 8 | Push button | Connected to left and right side of the watch and at bottom |
+| 9 | Neodymium magnets | 3 mm diameter × 2 mm thick;  |
 
 ## Repository layout
 

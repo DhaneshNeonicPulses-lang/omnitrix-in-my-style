@@ -18,8 +18,4 @@ Modeled in Tinkercad. Printed with default Ender 3 settings.
 | `d4.stl` | Dial ring 4 | Sticks to d2 |
 | `a.stl` | Side button A | |
 | `b.stl` | Side button B | |
-
-## TODO
-
-- Add photos of the assembled case.
-- Confirm filament and any hardware used.
+##
